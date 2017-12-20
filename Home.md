@@ -6,8 +6,9 @@ Kernel releases found here will be compatible to the following device/s:
 
 1. Samsung Galaxy S8 (DreamLTE|G950)
 2. Samsung Galaxy S8+ (Dream2LTE|G955)
+3. Samsung Galaxy Note 8 (GreatLTE|N950)
 
-Both should be running the Exynos 8895 SoC..
+Both should be running the **Exynos 8895** SoC..
 
 I am not responsible for bricks or any damage to your unit if you flashed my kernel for other device/s other than the listed above.
 
