@@ -8,7 +8,7 @@ All Images/Packages are flashable via **TWRP**.
 - Fixes, Cleanups and Initial release for Galaxy Note8 Exynos (greatlte)
 
 Grab builds here: [:package:](https://github.com/zeroblade1984/samsung_exynos8895/releases/tag/Prod_bld4)<br>
-## 12-21-2017
+## 12-21-2018
 - Update to Samsung OSRC source drop AQK7
 
 Grab builds here: [:package:](https://github.com/zeroblade1984/samsung_exynos8895/releases/tag/Prod_bld3)<br>
