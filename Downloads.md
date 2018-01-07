@@ -4,7 +4,7 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
-## 1-2-2018
+## 1-7-2018
 - Source Drop for Note8 (BQKG)
 - Applied some updates from the Note8 source drop to the S8/S8+
 
