@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 1-21-2018
+- Source Drop for S8/S8+ (AQL5)
+- Some cleanup here and there
+- Remove some debugging crap
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/samsung_exynos8895/releases/tag/Prod_bld6)<br>
 ## 1-7-2018
 - Source Drop for Note8 (BQKG)
 - Applied some updates from the Note8 source drop to the S8/S8+
