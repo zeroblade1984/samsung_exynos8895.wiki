@@ -4,6 +4,11 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 4-4-2018
+- Source Drop for Note 8 Oreo (CRC1)
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/samsung_exynos8895/releases/tag/OREO-Prod-bld1)<br>
+
 ## 1-21-2018
 - Source Drop for S8/S8+ (AQL5)
 - Some cleanup here and there
